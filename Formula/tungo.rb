@@ -1,16 +1,16 @@
 class Tungo < Formula
   desc "Fast and secure VPN tunnel"
   homepage "https://github.com/NLipatov/TunGo"
-  version "0.3.50"
+  version "0.3.53"
   license "AGPL-3.0-only"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/NLipatov/TunGo/releases/download/#{version}/tungo-darwin-arm64"
-      sha256 "88a97f859cd1cf530446ceb96229167353878c9657e316a5ca3d6e7534f7aab0"
+      sha256 "94cb0f73dc46df6c4b4c52af48a7b045a89e9dcba46ee70b8f9885aaa517e2ca"
     else
       url "https://github.com/NLipatov/TunGo/releases/download/#{version}/tungo-darwin-amd64"
-      sha256 "91990512ae8f8a355408bdd776faf0fbd02f20cfe7ac8be79abe5abd528c61b9"
+      sha256 "daf3f26b58260e6fe81018e6b91a89203df352775243362d6a931af5d1450ea5"
     end
   end
 
